@@ -60,11 +60,16 @@ p { margin: 0 0 var(--unit);
   line-height: 1;
 }
 
+.content {
+	margin: var(--gutter);
+}
+
 .section {
 	margin: 0 auto;
 	display: grid;
-	grid-template-areas: 'head head blank
-						  C1   C2   C3   ';
+	grid-template-areas: 'head head blank'
+						  'C1   C2   C3  ';
+	gap: var(--gutter) var(--gutter);
 	align-content: space-evenly;
 }
 .sectionTitle {grid-area: head;}
